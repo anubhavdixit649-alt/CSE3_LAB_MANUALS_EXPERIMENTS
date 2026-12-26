@@ -1,0 +1,44 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f4f6fa;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+header {
+  margin: 12px;
+  padding: 10px;
+  background: #222;
+  color: white;
+  text-align: center;
+}
+header h1 { margin: 5px; font-size: 26px; }
+.product {
+  width: 320px;
+  margin: 24px auto;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background: white;
+  box-shadow: 0 2px 8px #00000018;
+}
+.product img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+.product h2 { margin-bottom: 8px; font-size: 18px; }
+.product p { font-size: 14px; line-height: 1.5; }
+.price { color: #087a36; font-weight: bold; }
+.price del { color: #888; font-size: 12px; font-weight: normal; }
+button {
+  width: 100%;
+  padding: 10px;
+  border: 0;
+  border-radius: 4px;
+  background: #0866c6;
+  color: white;
+  cursor: pointer;
+}
+button:hover { background: #064f99; }
